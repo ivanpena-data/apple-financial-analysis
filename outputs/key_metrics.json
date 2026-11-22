@@ -1,0 +1,578 @@
+{
+  "dataset_audit": {
+    "daily_rows": 11370,
+    "date_start": "1980-12-12",
+    "date_end": "2026-01-23",
+    "quarterly_rows_total": 182,
+    "quarterly_rows_complete": 180,
+    "annual_rows_total": 46,
+    "annual_rows_complete": 44,
+    "revenue_fiscal_years_count": 8,
+    "revenue_fiscal_years_range": "FY2018-FY2025",
+    "fanout_fy2025_raw_daily_sum_busd": 104040.25,
+    "fanout_fy2025_quarterly_sum_busd": 1664.64,
+    "fanout_fy2025_true_busd": 416.16,
+    "max_segment_reconciliation_diff_musd": 0.0,
+    "zero_volume_days": 1,
+    "zero_volume_date": "1981-08-10",
+    "dividend_dates_count": 89,
+    "stock_splits_count": 5,
+    "cumulative_split_multiplier": 224.0,
+    "volatility_bug_demo": [
+      {
+        "Calendar Year": 1985,
+        "Avg Adj Close ($)": 0.0692,
+        "Raw volatility_20d (USD Std)": 0.0033,
+        "True 20d Ann. Return Vol (%)": 43.09
+      },
+      {
+        "Calendar Year": 2000,
+        "Avg Adj Close ($)": 0.6855,
+        "Raw volatility_20d (USD Std)": 0.0586,
+        "True 20d Ann. Return Vol (%)": 78.94
+      },
+      {
+        "Calendar Year": 2015,
+        "Avg Adj Close ($)": 26.8447,
+        "Raw volatility_20d (USD Std)": 0.6589,
+        "True 20d Ann. Return Vol (%)": 25.73
+      },
+      {
+        "Calendar Year": 2025,
+        "Avg Adj Close ($)": 231.7797,
+        "Raw volatility_20d (USD Std)": 7.1021,
+        "True 20d Ann. Return Vol (%)": 28.69
+      }
+    ]
+  },
+  "market_trajectory": {
+    "ipo_date": "1980-12-12",
+    "end_date": "2026-01-23",
+    "years_elapsed": 45.11,
+    "ipo_close_usd": 0.098389,
+    "end_close_usd": 248.04,
+    "min_close_usd": 0.037645,
+    "min_close_date": "1982-07-08",
+    "ath_close_usd": 286.19,
+    "ath_close_date": "2025-12-02",
+    "ath_intraday_high_usd": 288.62,
+    "ath_intraday_high_date": "2025-12-03",
+    "wealth_multiple_end": 2521.0,
+    "cum_return_end_pct": 252001.3,
+    "cagr_ipo_to_end_pct": 18.96,
+    "ath_multiple": 2908.8,
+    "cagr_ipo_to_ath_pct": 19.4,
+    "max_historical_drawdown_pct": -81.8,
+    "max_historical_drawdown_date": "2003-04-17",
+    "complete_fy_count": 44,
+    "complete_fy_avg_return_pct": 31.93,
+    "complete_fy_median_return_pct": 23.79,
+    "best_complete_fy": {
+      "fiscal_year": 1987,
+      "return_pct": 238.26
+    },
+    "worst_complete_fy": {
+      "fiscal_year": 1993,
+      "return_pct": -47.64
+    },
+    "splits": [
+      {
+        "date": "1987-06-16",
+        "ratio": "2:1"
+      },
+      {
+        "date": "2000-06-21",
+        "ratio": "2:1"
+      },
+      {
+        "date": "2005-02-28",
+        "ratio": "2:1"
+      },
+      {
+        "date": "2014-06-09",
+        "ratio": "7:1"
+      },
+      {
+        "date": "2020-08-31",
+        "ratio": "4:1"
+      }
+    ],
+    "decades": [
+      {
+        "Decade": "1980s",
+        "Trading Days": 2288,
+        "Start Close ($)": 0.0984,
+        "End Close ($)": 0.25,
+        "Decade Return (%)": 151.0,
+        "CAGR (%)": 10.71,
+        "Ann. Volatility (%)": 49.88,
+        "Sharpe Proxy": 0.46,
+        "Max Intra-Decade DD (%)": -76.89
+      },
+      {
+        "Decade": "1990s",
+        "Trading Days": 2528,
+        "Start Close ($)": 0.2609,
+        "End Close ($)": 0.77,
+        "Decade Return (%)": 195.4,
+        "CAGR (%)": 11.45,
+        "Ann. Volatility (%)": 50.55,
+        "Sharpe Proxy": 0.47,
+        "Max Intra-Decade DD (%)": -81.24
+      },
+      {
+        "Decade": "2000s",
+        "Trading Days": 2515,
+        "Start Close ($)": 0.8393,
+        "End Close ($)": 6.32,
+        "Decade Return (%)": 653.0,
+        "CAGR (%)": 22.39,
+        "Ann. Volatility (%)": 50.94,
+        "Sharpe Proxy": 0.68,
+        "Max Intra-Decade DD (%)": -81.8
+      },
+      {
+        "Decade": "2010s",
+        "Trading Days": 2516,
+        "Start Close ($)": 6.4184,
+        "End Close ($)": 70.85,
+        "Decade Return (%)": 1003.9,
+        "CAGR (%)": 27.18,
+        "Ann. Volatility (%)": 25.75,
+        "Sharpe Proxy": 1.07,
+        "Max Intra-Decade DD (%)": -43.8
+      },
+      {
+        "Decade": "2020s",
+        "Trading Days": 1523,
+        "Start Close ($)": 72.4683,
+        "End Close ($)": 248.04,
+        "Decade Return (%)": 242.3,
+        "CAGR (%)": 22.52,
+        "Ann. Volatility (%)": 31.71,
+        "Sharpe Proxy": 0.81,
+        "Max Intra-Decade DD (%)": -33.36
+      }
+    ]
+  },
+  "revenue_segments": {
+    "fy2018_total_musd": 265595.0,
+    "fy2025_total_musd": 416161.0,
+    "total_dollar_growth_musd": 150566.0,
+    "total_pct_growth": 56.69,
+    "total_7yr_cagr_pct": 6.63,
+    "services_to_iphone_fy2018": 0.2411,
+    "services_to_iphone_fy2025": 0.5208,
+    "non_iphone_share_fy2018_pct": 37.92,
+    "non_iphone_share_fy2025_pct": 49.64,
+    "annual_totals": [
+      {
+        "fiscal_year": 2018,
+        "revenue_total_musd": 265595.0,
+        "yoy_pct": null,
+        "share_iphone_pct": 62.08,
+        "share_services_pct": 14.97,
+        "services_to_iphone_ratio": 0.2411
+      },
+      {
+        "fiscal_year": 2019,
+        "revenue_total_musd": 260174.0,
+        "yoy_pct": -2.04,
+        "share_iphone_pct": 54.73,
+        "share_services_pct": 17.79,
+        "services_to_iphone_ratio": 0.3251
+      },
+      {
+        "fiscal_year": 2020,
+        "revenue_total_musd": 274515.0,
+        "yoy_pct": 5.51,
+        "share_iphone_pct": 50.19,
+        "share_services_pct": 19.59,
+        "services_to_iphone_ratio": 0.3902
+      },
+      {
+        "fiscal_year": 2021,
+        "revenue_total_musd": 365817.0,
+        "yoy_pct": 33.26,
+        "share_iphone_pct": 52.48,
+        "share_services_pct": 18.7,
+        "services_to_iphone_ratio": 0.3564
+      },
+      {
+        "fiscal_year": 2022,
+        "revenue_total_musd": 394328.0,
+        "yoy_pct": 7.79,
+        "share_iphone_pct": 52.11,
+        "share_services_pct": 19.81,
+        "services_to_iphone_ratio": 0.3802
+      },
+      {
+        "fiscal_year": 2023,
+        "revenue_total_musd": 383285.0,
+        "yoy_pct": -2.8,
+        "share_iphone_pct": 52.33,
+        "share_services_pct": 22.23,
+        "services_to_iphone_ratio": 0.4248
+      },
+      {
+        "fiscal_year": 2024,
+        "revenue_total_musd": 391035.0,
+        "yoy_pct": 2.02,
+        "share_iphone_pct": 51.45,
+        "share_services_pct": 24.59,
+        "services_to_iphone_ratio": 0.478
+      },
+      {
+        "fiscal_year": 2025,
+        "revenue_total_musd": 416161.0,
+        "yoy_pct": 6.43,
+        "share_iphone_pct": 50.36,
+        "share_services_pct": 26.23,
+        "services_to_iphone_ratio": 0.5208
+      }
+    ],
+    "segment_breakdown": [
+      {
+        "Segment": "iPhone",
+        "FY2018 ($M)": 164888.0,
+        "FY2025 ($M)": 209586.0,
+        "7-Yr Growth ($M)": 44698.0,
+        "7-Yr Growth (%)": 27.11,
+        "7-Yr CAGR (%)": 3.49,
+        "Share of Total Growth (%)": 29.69,
+        "FY2018 Share (%)": 62.08,
+        "FY2025 Share (%)": 50.36,
+        "Share Shift (pp)": -11.72
+      },
+      {
+        "Segment": "Services",
+        "FY2018 ($M)": 39748.0,
+        "FY2025 ($M)": 109158.0,
+        "7-Yr Growth ($M)": 69410.0,
+        "7-Yr Growth (%)": 174.63,
+        "7-Yr CAGR (%)": 15.53,
+        "Share of Total Growth (%)": 46.1,
+        "FY2018 Share (%)": 14.97,
+        "FY2025 Share (%)": 26.23,
+        "Share Shift (pp)": 11.26
+      },
+      {
+        "Segment": "Wearables",
+        "FY2018 ($M)": 17381.0,
+        "FY2025 ($M)": 35686.0,
+        "7-Yr Growth ($M)": 18305.0,
+        "7-Yr Growth (%)": 105.32,
+        "7-Yr CAGR (%)": 10.82,
+        "Share of Total Growth (%)": 12.16,
+        "FY2018 Share (%)": 6.54,
+        "FY2025 Share (%)": 8.57,
+        "Share Shift (pp)": 2.03
+      },
+      {
+        "Segment": "Mac",
+        "FY2018 ($M)": 25198.0,
+        "FY2025 ($M)": 33708.0,
+        "7-Yr Growth ($M)": 8510.0,
+        "7-Yr Growth (%)": 33.77,
+        "7-Yr CAGR (%)": 4.24,
+        "Share of Total Growth (%)": 5.65,
+        "FY2018 Share (%)": 9.49,
+        "FY2025 Share (%)": 8.1,
+        "Share Shift (pp)": -1.39
+      },
+      {
+        "Segment": "iPad",
+        "FY2018 ($M)": 18380.0,
+        "FY2025 ($M)": 28023.0,
+        "7-Yr Growth ($M)": 9643.0,
+        "7-Yr Growth (%)": 52.46,
+        "7-Yr CAGR (%)": 6.21,
+        "Share of Total Growth (%)": 6.4,
+        "FY2018 Share (%)": 6.92,
+        "FY2025 Share (%)": 6.73,
+        "Share Shift (pp)": -0.19
+      }
+    ]
+  },
+  "seasonality": {
+    "complete_quarters_count": 180,
+    "period_start": "FY1981-Q2",
+    "period_end": "FY2026-Q1",
+    "by_quarter": [
+      {
+        "Fiscal Quarter": "Q1",
+        "Calendar Months": "Q1 (Oct\u2013Dec)",
+        "Complete Quarters (n)": 45,
+        "Mean Return (%)": 11.45,
+        "Median Return (%)": 10.21,
+        "Return Std Dev (%)": 25.65,
+        "Win Rate (%)": 71.11,
+        "Mean Ann. Volatility (%)": 40.3,
+        "Mean Max Drawdown (%)": -16.54,
+        "Avg Daily Volume (M)": 309.0
+      },
+      {
+        "Fiscal Quarter": "Q2",
+        "Calendar Months": "Q2 (Jan\u2013Mar)",
+        "Complete Quarters (n)": 45,
+        "Mean Return (%)": 8.8,
+        "Median Return (%)": 3.52,
+        "Return Std Dev (%)": 27.54,
+        "Win Rate (%)": 53.33,
+        "Mean Ann. Volatility (%)": 41.63,
+        "Mean Max Drawdown (%)": -17.57,
+        "Avg Daily Volume (M)": 349.2
+      },
+      {
+        "Fiscal Quarter": "Q3",
+        "Calendar Months": "Q3 (Apr\u2013Jun)",
+        "Complete Quarters (n)": 45,
+        "Mean Return (%)": 3.85,
+        "Median Return (%)": 5.35,
+        "Return Std Dev (%)": 20.15,
+        "Win Rate (%)": 60.0,
+        "Mean Ann. Volatility (%)": 37.58,
+        "Mean Max Drawdown (%)": -18.01,
+        "Avg Daily Volume (M)": 295.4
+      },
+      {
+        "Fiscal Quarter": "Q4",
+        "Calendar Months": "Q4 (Jul\u2013Sep)",
+        "Complete Quarters (n)": 45,
+        "Mean Return (%)": 5.47,
+        "Median Return (%)": 8.95,
+        "Return Std Dev (%)": 26.44,
+        "Win Rate (%)": 64.44,
+        "Mean Ann. Volatility (%)": 41.69,
+        "Mean Max Drawdown (%)": -18.97,
+        "Avg Daily Volume (M)": 288.1
+      }
+    ],
+    "kruskal_wallis_return": {
+      "H": 1.9551,
+      "p_value": 0.5818,
+      "significant_alpha_05": false
+    },
+    "anova_return": {
+      "F": 0.8264,
+      "p_value": 0.4809,
+      "significant_alpha_05": false
+    },
+    "kruskal_wallis_volatility": {
+      "H": 1.3842,
+      "p_value": 0.7092
+    }
+  },
+  "fundamental_vs_market": {
+    "correlations": [
+      {
+        "Relationship": "Total Revenue ($M) vs. FY-End Close ($)",
+        "n (FYs)": 8,
+        "Pearson r": 0.8719,
+        "Pearson p-value": 0.004762,
+        "Spearman rho": 0.8333,
+        "Spearman p-value": 0.010176
+      },
+      {
+        "Relationship": "Total Revenue ($M) vs. FY-Avg Close ($)",
+        "n (FYs)": 8,
+        "Pearson r": 0.9623,
+        "Pearson p-value": 0.00013,
+        "Spearman rho": 0.9048,
+        "Spearman p-value": 0.002008
+      },
+      {
+        "Relationship": "Services Revenue ($M) vs. FY-End Close ($)",
+        "n (FYs)": 8,
+        "Pearson r": 0.9749,
+        "Pearson p-value": 3.9e-05,
+        "Spearman rho": 0.9762,
+        "Spearman p-value": 3.3e-05
+      },
+      {
+        "Relationship": "iPhone Revenue ($M) vs. FY-End Close ($)",
+        "n (FYs)": 8,
+        "Pearson r": 0.7636,
+        "Pearson p-value": 0.027444,
+        "Spearman rho": 0.7619,
+        "Spearman p-value": 0.028005
+      },
+      {
+        "Relationship": "Total Revenue YoY (%) vs. Annual Stock Return (%)",
+        "n (FYs)": 7,
+        "Pearson r": -0.0111,
+        "Pearson p-value": 0.981075,
+        "Spearman rho": -0.2857,
+        "Spearman p-value": 0.534509
+      }
+    ],
+    "annual_decomposition": [
+      {
+        "fiscal_year": 2018,
+        "close_end_usd": 53.47,
+        "annual_return_pct": 48.69,
+        "revenue_total_yoy_pct": null,
+        "return_minus_rev_growth_pp": null
+      },
+      {
+        "fiscal_year": 2019,
+        "close_end_usd": 53.88,
+        "annual_return_pct": 0.76,
+        "revenue_total_yoy_pct": -2.04,
+        "return_minus_rev_growth_pp": 2.8
+      },
+      {
+        "fiscal_year": 2020,
+        "close_end_usd": 112.54,
+        "annual_return_pct": 108.88,
+        "revenue_total_yoy_pct": 5.51,
+        "return_minus_rev_growth_pp": 103.37
+      },
+      {
+        "fiscal_year": 2021,
+        "close_end_usd": 138.39,
+        "annual_return_pct": 22.97,
+        "revenue_total_yoy_pct": 33.26,
+        "return_minus_rev_growth_pp": -10.29
+      },
+      {
+        "fiscal_year": 2022,
+        "close_end_usd": 135.92,
+        "annual_return_pct": -1.78,
+        "revenue_total_yoy_pct": 7.79,
+        "return_minus_rev_growth_pp": -9.58
+      },
+      {
+        "fiscal_year": 2023,
+        "close_end_usd": 169.39,
+        "annual_return_pct": 24.62,
+        "revenue_total_yoy_pct": -2.8,
+        "return_minus_rev_growth_pp": 27.42
+      },
+      {
+        "fiscal_year": 2024,
+        "close_end_usd": 231.7,
+        "annual_return_pct": 36.79,
+        "revenue_total_yoy_pct": 2.02,
+        "return_minus_rev_growth_pp": 34.76
+      },
+      {
+        "fiscal_year": 2025,
+        "close_end_usd": 254.38,
+        "annual_return_pct": 9.79,
+        "revenue_total_yoy_pct": 6.43,
+        "return_minus_rev_growth_pp": 3.37
+      }
+    ]
+  },
+  "risk_and_regimes": {
+    "crisis_drawdowns": [
+      {
+        "Crisis / Drawdown Event": "1987 Black Monday",
+        "Peak Date": "1987-10-05",
+        "Trough Date": "1987-10-26",
+        "Peak Close ($)": 0.41,
+        "Trough Close ($)": 0.19,
+        "Max Drawdown (%)": -52.74
+      },
+      {
+        "Crisis / Drawdown Event": "1990s Pre-Jobs Crisis",
+        "Peak Date": "1991-04-02",
+        "Trough Date": "1997-12-23",
+        "Peak Close ($)": 0.52,
+        "Trough Close ($)": 0.1,
+        "Max Drawdown (%)": -81.24
+      },
+      {
+        "Crisis / Drawdown Event": "Dot-Com Bust (2000\u20132003)",
+        "Peak Date": "2000-03-22",
+        "Trough Date": "2003-04-17",
+        "Peak Close ($)": 1.08,
+        "Trough Close ($)": 0.2,
+        "Max Drawdown (%)": -81.8
+      },
+      {
+        "Crisis / Drawdown Event": "2008 Global Financial Crisis",
+        "Peak Date": "2007-12-28",
+        "Trough Date": "2009-01-20",
+        "Peak Close ($)": 5.99,
+        "Trough Close ($)": 2.35,
+        "Max Drawdown (%)": -60.87
+      },
+      {
+        "Crisis / Drawdown Event": "2012\u20132013 Hardware Cycle",
+        "Peak Date": "2012-09-19",
+        "Trough Date": "2013-04-19",
+        "Peak Close ($)": 21.15,
+        "Trough Close ($)": 11.89,
+        "Max Drawdown (%)": -43.8
+      },
+      {
+        "Crisis / Drawdown Event": "2018 Q4 Market Selloff",
+        "Peak Date": "2018-10-03",
+        "Trough Date": "2019-01-03",
+        "Peak Close ($)": 54.97,
+        "Trough Close ($)": 33.8,
+        "Max Drawdown (%)": -38.52
+      },
+      {
+        "Crisis / Drawdown Event": "2020 COVID-19 Shock",
+        "Peak Date": "2020-02-12",
+        "Trough Date": "2020-03-23",
+        "Peak Close ($)": 79.13,
+        "Trough Close ($)": 54.26,
+        "Max Drawdown (%)": -31.43
+      },
+      {
+        "Crisis / Drawdown Event": "2022\u20132023 Rate-Hike Cycle",
+        "Peak Date": "2022-01-03",
+        "Trough Date": "2023-01-05",
+        "Peak Close ($)": 178.27,
+        "Trough Close ($)": 123.16,
+        "Max Drawdown (%)": -30.91
+      },
+      {
+        "Crisis / Drawdown Event": "2025 Macro/Tariff Pullback",
+        "Peak Date": "2024-12-26",
+        "Trough Date": "2025-04-08",
+        "Peak Close ($)": 257.85,
+        "Trough Close ($)": 171.83,
+        "Max Drawdown (%)": -33.36
+      }
+    ],
+    "sma200_valid_days": 11171,
+    "sma200_regimes": [
+      {
+        "Trend Regime": "Above SMA-200 (Uptrend)",
+        "Trading Days": 7331,
+        "Share of Time (%)": 65.63,
+        "Fwd 1-Day Ann. Return (%)": 33.05,
+        "Fwd 1-Day Ann. Vol (%)": 38.75,
+        "Fwd Sharpe Proxy": 0.85,
+        "Fwd 20-Day Mean (%)": 2.17,
+        "Fwd 20-Day Win Rate (%)": 59.54,
+        "Fwd 60-Day Mean (%)": 6.63
+      },
+      {
+        "Trend Regime": "Below SMA-200 (Downtrend)",
+        "Trading Days": 3840,
+        "Share of Time (%)": 34.37,
+        "Fwd 1-Day Ann. Return (%)": 21.03,
+        "Fwd 1-Day Ann. Vol (%)": 51.67,
+        "Fwd Sharpe Proxy": 0.41,
+        "Fwd 20-Day Mean (%)": 2.53,
+        "Fwd 20-Day Win Rate (%)": 54.87,
+        "Fwd 60-Day Mean (%)": 8.36
+      }
+    ],
+    "rsi_14": {
+      "valid_days": 11357,
+      "mean": 53.33,
+      "median": 53.35,
+      "std": 17.54,
+      "pct_oversold_lt_30": 9.81,
+      "pct_neutral_30_70": 71.59,
+      "pct_overbought_gt_70": 18.6
+    }
+  }
+}

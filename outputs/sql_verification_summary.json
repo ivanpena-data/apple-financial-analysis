@@ -1,0 +1,1382 @@
+{
+  "metadata": {
+    "project": "Apple Inc. (AAPL) Financial Analysis (1980-2026)",
+    "sqlite_version": "3.51.0",
+    "generated_utc": "2026-11-22T23:23:23Z",
+    "database_mode": "in_memory_ephemeral",
+    "ddl_statements_executed": 3,
+    "queries_executed": 15,
+    "all_assertions_passed": true,
+    "loaded_table_row_counts": {
+      "aapl_daily": 11370,
+      "aapl_quarterly": 182,
+      "aapl_annual": 46
+    }
+  },
+  "files": {
+    "01_schema_and_quality_checks.sql": {
+      "q1_table_inventory_and_coverage": {
+        "row_count": 3,
+        "columns": [
+          "table_name",
+          "total_rows",
+          "start_date",
+          "end_date",
+          "complete_records",
+          "partial_records"
+        ],
+        "rows": [
+          {
+            "table_name": "aapl_daily",
+            "total_rows": 11370,
+            "start_date": "1980-12-12",
+            "end_date": "2026-01-23",
+            "complete_records": 11370,
+            "partial_records": 0
+          },
+          {
+            "table_name": "aapl_quarterly",
+            "total_rows": 182,
+            "start_date": "1980-12-12",
+            "end_date": "2026-01-23",
+            "complete_records": 180,
+            "partial_records": 2
+          },
+          {
+            "table_name": "aapl_annual",
+            "total_rows": 46,
+            "start_date": "1980-12-12",
+            "end_date": "2026-01-23",
+            "complete_records": 44,
+            "partial_records": 2
+          }
+        ]
+      },
+      "q2_primary_key_and_ohlc_quality_audit": {
+        "row_count": 6,
+        "columns": [
+          "check_name",
+          "violation_count",
+          "status"
+        ],
+        "rows": [
+          {
+            "check_name": "daily_duplicate_dates",
+            "violation_count": 0,
+            "status": "PASS"
+          },
+          {
+            "check_name": "daily_ohlc_or_nonpositive_price",
+            "violation_count": 0,
+            "status": "PASS"
+          },
+          {
+            "check_name": "quarterly_duplicate_periods",
+            "violation_count": 0,
+            "status": "PASS"
+          },
+          {
+            "check_name": "annual_duplicate_fiscal_years",
+            "violation_count": 0,
+            "status": "PASS"
+          },
+          {
+            "check_name": "trading_days_conservation_qtr_vs_daily",
+            "violation_count": 0,
+            "status": "PASS"
+          },
+          {
+            "check_name": "trading_days_conservation_ann_vs_daily",
+            "violation_count": 0,
+            "status": "PASS"
+          }
+        ]
+      },
+      "q3_partial_vs_complete_fiscal_periods": {
+        "row_count": 4,
+        "columns": [
+          "grain",
+          "period_label",
+          "start_date",
+          "end_date",
+          "trading_days",
+          "completeness_flag"
+        ],
+        "rows": [
+          {
+            "grain": "Annual (FY)",
+            "period_label": "1981",
+            "start_date": "1980-12-12",
+            "end_date": "1981-09-30",
+            "trading_days": 202,
+            "completeness_flag": "PARTIAL"
+          },
+          {
+            "grain": "Annual (FY)",
+            "period_label": "2026",
+            "start_date": "2025-10-01",
+            "end_date": "2026-01-23",
+            "trading_days": 79,
+            "completeness_flag": "PARTIAL"
+          },
+          {
+            "grain": "Quarterly (FQ)",
+            "period_label": "FY1981-Q1",
+            "start_date": "1980-12-12",
+            "end_date": "1980-12-31",
+            "trading_days": 13,
+            "completeness_flag": "PARTIAL"
+          },
+          {
+            "grain": "Quarterly (FQ)",
+            "period_label": "FY2026-Q2",
+            "start_date": "2026-01-02",
+            "end_date": "2026-01-23",
+            "trading_days": 15,
+            "completeness_flag": "PARTIAL"
+          }
+        ]
+      },
+      "q4_segment_revenue_reconciliation_audit": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "revenue_total_musd",
+          "computed_segments_sum_musd",
+          "revenue_reconciliation_diff_musd",
+          "computed_shares_sum_pct",
+          "reconciliation_status"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "revenue_total_musd": 265595.0,
+            "computed_segments_sum_musd": 265595.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2019,
+            "revenue_total_musd": 260174.0,
+            "computed_segments_sum_musd": 260174.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2020,
+            "revenue_total_musd": 274515.0,
+            "computed_segments_sum_musd": 274515.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2021,
+            "revenue_total_musd": 365817.0,
+            "computed_segments_sum_musd": 365817.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2022,
+            "revenue_total_musd": 394328.0,
+            "computed_segments_sum_musd": 394328.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2023,
+            "revenue_total_musd": 383285.0,
+            "computed_segments_sum_musd": 383285.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2024,
+            "revenue_total_musd": 391035.0,
+            "computed_segments_sum_musd": 391035.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          },
+          {
+            "fiscal_year": 2025,
+            "revenue_total_musd": 416161.0,
+            "computed_segments_sum_musd": 416161.0,
+            "revenue_reconciliation_diff_musd": 0.0,
+            "computed_shares_sum_pct": 100.0,
+            "reconciliation_status": "PASS"
+          }
+        ]
+      },
+      "q5_annual_fanout_trap_audit": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "quarterly_rows_count",
+          "true_annual_revenue_musd",
+          "naive_quarterly_sum_musd",
+          "fanout_inflation_factor"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 265595.0,
+            "naive_quarterly_sum_musd": 1062380.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2019,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 260174.0,
+            "naive_quarterly_sum_musd": 1040696.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2020,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 274515.0,
+            "naive_quarterly_sum_musd": 1098060.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2021,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 365817.0,
+            "naive_quarterly_sum_musd": 1463268.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2022,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 394328.0,
+            "naive_quarterly_sum_musd": 1577312.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2023,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 383285.0,
+            "naive_quarterly_sum_musd": 1533140.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2024,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 391035.0,
+            "naive_quarterly_sum_musd": 1564140.0,
+            "fanout_inflation_factor": 4.0
+          },
+          {
+            "fiscal_year": 2025,
+            "quarterly_rows_count": 4,
+            "true_annual_revenue_musd": 416161.0,
+            "naive_quarterly_sum_musd": 1664644.0,
+            "fanout_inflation_factor": 4.0
+          }
+        ]
+      }
+    },
+    "02_executive_kpis_and_segments.sql": {
+      "q1_annual_revenue_growth_and_rolling": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "revenue_total_musd",
+          "yoy_dollar_growth_musd",
+          "yoy_growth_pct",
+          "cumulative_revenue_musd",
+          "rolling_3yr_avg_revenue_musd",
+          "index_fy2018_100",
+          "revenue_rank"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "revenue_total_musd": 265595.0,
+            "yoy_dollar_growth_musd": null,
+            "yoy_growth_pct": null,
+            "cumulative_revenue_musd": 265595.0,
+            "rolling_3yr_avg_revenue_musd": 265595.0,
+            "index_fy2018_100": 100.0,
+            "revenue_rank": 7
+          },
+          {
+            "fiscal_year": 2019,
+            "revenue_total_musd": 260174.0,
+            "yoy_dollar_growth_musd": -5421.0,
+            "yoy_growth_pct": -2.04,
+            "cumulative_revenue_musd": 525769.0,
+            "rolling_3yr_avg_revenue_musd": 262884.5,
+            "index_fy2018_100": 97.96,
+            "revenue_rank": 8
+          },
+          {
+            "fiscal_year": 2020,
+            "revenue_total_musd": 274515.0,
+            "yoy_dollar_growth_musd": 14341.0,
+            "yoy_growth_pct": 5.51,
+            "cumulative_revenue_musd": 800284.0,
+            "rolling_3yr_avg_revenue_musd": 266761.33,
+            "index_fy2018_100": 103.36,
+            "revenue_rank": 6
+          },
+          {
+            "fiscal_year": 2021,
+            "revenue_total_musd": 365817.0,
+            "yoy_dollar_growth_musd": 91302.0,
+            "yoy_growth_pct": 33.26,
+            "cumulative_revenue_musd": 1166101.0,
+            "rolling_3yr_avg_revenue_musd": 300168.67,
+            "index_fy2018_100": 137.73,
+            "revenue_rank": 5
+          },
+          {
+            "fiscal_year": 2022,
+            "revenue_total_musd": 394328.0,
+            "yoy_dollar_growth_musd": 28511.0,
+            "yoy_growth_pct": 7.79,
+            "cumulative_revenue_musd": 1560429.0,
+            "rolling_3yr_avg_revenue_musd": 344886.67,
+            "index_fy2018_100": 148.47,
+            "revenue_rank": 2
+          },
+          {
+            "fiscal_year": 2023,
+            "revenue_total_musd": 383285.0,
+            "yoy_dollar_growth_musd": -11043.0,
+            "yoy_growth_pct": -2.8,
+            "cumulative_revenue_musd": 1943714.0,
+            "rolling_3yr_avg_revenue_musd": 381143.33,
+            "index_fy2018_100": 144.31,
+            "revenue_rank": 4
+          },
+          {
+            "fiscal_year": 2024,
+            "revenue_total_musd": 391035.0,
+            "yoy_dollar_growth_musd": 7750.0,
+            "yoy_growth_pct": 2.02,
+            "cumulative_revenue_musd": 2334749.0,
+            "rolling_3yr_avg_revenue_musd": 389549.33,
+            "index_fy2018_100": 147.23,
+            "revenue_rank": 3
+          },
+          {
+            "fiscal_year": 2025,
+            "revenue_total_musd": 416161.0,
+            "yoy_dollar_growth_musd": 25126.0,
+            "yoy_growth_pct": 6.43,
+            "cumulative_revenue_musd": 2750910.0,
+            "rolling_3yr_avg_revenue_musd": 396827.0,
+            "index_fy2018_100": 156.69,
+            "revenue_rank": 1
+          }
+        ]
+      },
+      "q2_segment_mix_shift_and_diversification": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "total_rev_musd",
+          "iphone_rev_musd",
+          "services_rev_musd",
+          "non_iphone_rev_musd",
+          "iphone_share_pct",
+          "services_share_pct",
+          "wearables_share_pct",
+          "mac_share_pct",
+          "ipad_share_pct",
+          "non_iphone_share_pct",
+          "services_to_iphone_ratio",
+          "iphone_share_shift_vs_fy18_pp",
+          "services_share_shift_vs_fy18_pp",
+          "non_iphone_shift_vs_fy18_pp"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "total_rev_musd": 265595.0,
+            "iphone_rev_musd": 164888.0,
+            "services_rev_musd": 39748.0,
+            "non_iphone_rev_musd": 100707.0,
+            "iphone_share_pct": 62.08,
+            "services_share_pct": 14.97,
+            "wearables_share_pct": 6.54,
+            "mac_share_pct": 9.49,
+            "ipad_share_pct": 6.92,
+            "non_iphone_share_pct": 37.92,
+            "services_to_iphone_ratio": 0.2411,
+            "iphone_share_shift_vs_fy18_pp": 0.0,
+            "services_share_shift_vs_fy18_pp": 0.0,
+            "non_iphone_shift_vs_fy18_pp": 0.0
+          },
+          {
+            "fiscal_year": 2019,
+            "total_rev_musd": 260174.0,
+            "iphone_rev_musd": 142381.0,
+            "services_rev_musd": 46291.0,
+            "non_iphone_rev_musd": 117793.0,
+            "iphone_share_pct": 54.73,
+            "services_share_pct": 17.79,
+            "wearables_share_pct": 9.41,
+            "mac_share_pct": 9.89,
+            "ipad_share_pct": 8.18,
+            "non_iphone_share_pct": 45.27,
+            "services_to_iphone_ratio": 0.3251,
+            "iphone_share_shift_vs_fy18_pp": -7.36,
+            "services_share_shift_vs_fy18_pp": 2.83,
+            "non_iphone_shift_vs_fy18_pp": 7.36
+          },
+          {
+            "fiscal_year": 2020,
+            "total_rev_musd": 274515.0,
+            "iphone_rev_musd": 137781.0,
+            "services_rev_musd": 53768.0,
+            "non_iphone_rev_musd": 136734.0,
+            "iphone_share_pct": 50.19,
+            "services_share_pct": 19.59,
+            "wearables_share_pct": 11.15,
+            "mac_share_pct": 10.43,
+            "ipad_share_pct": 8.64,
+            "non_iphone_share_pct": 49.81,
+            "services_to_iphone_ratio": 0.3902,
+            "iphone_share_shift_vs_fy18_pp": -11.89,
+            "services_share_shift_vs_fy18_pp": 4.62,
+            "non_iphone_shift_vs_fy18_pp": 11.89
+          },
+          {
+            "fiscal_year": 2021,
+            "total_rev_musd": 365817.0,
+            "iphone_rev_musd": 191973.0,
+            "services_rev_musd": 68425.0,
+            "non_iphone_rev_musd": 173844.0,
+            "iphone_share_pct": 52.48,
+            "services_share_pct": 18.7,
+            "wearables_share_pct": 10.49,
+            "mac_share_pct": 9.62,
+            "ipad_share_pct": 8.71,
+            "non_iphone_share_pct": 47.52,
+            "services_to_iphone_ratio": 0.3564,
+            "iphone_share_shift_vs_fy18_pp": -9.6,
+            "services_share_shift_vs_fy18_pp": 3.74,
+            "non_iphone_shift_vs_fy18_pp": 9.6
+          },
+          {
+            "fiscal_year": 2022,
+            "total_rev_musd": 394328.0,
+            "iphone_rev_musd": 205489.0,
+            "services_rev_musd": 78129.0,
+            "non_iphone_rev_musd": 188839.0,
+            "iphone_share_pct": 52.11,
+            "services_share_pct": 19.81,
+            "wearables_share_pct": 10.46,
+            "mac_share_pct": 10.19,
+            "ipad_share_pct": 7.43,
+            "non_iphone_share_pct": 47.89,
+            "services_to_iphone_ratio": 0.3802,
+            "iphone_share_shift_vs_fy18_pp": -9.97,
+            "services_share_shift_vs_fy18_pp": 4.85,
+            "non_iphone_shift_vs_fy18_pp": 9.97
+          },
+          {
+            "fiscal_year": 2023,
+            "total_rev_musd": 383285.0,
+            "iphone_rev_musd": 200583.0,
+            "services_rev_musd": 85200.0,
+            "non_iphone_rev_musd": 182702.0,
+            "iphone_share_pct": 52.33,
+            "services_share_pct": 22.23,
+            "wearables_share_pct": 10.4,
+            "mac_share_pct": 7.66,
+            "ipad_share_pct": 7.38,
+            "non_iphone_share_pct": 47.67,
+            "services_to_iphone_ratio": 0.4248,
+            "iphone_share_shift_vs_fy18_pp": -9.75,
+            "services_share_shift_vs_fy18_pp": 7.26,
+            "non_iphone_shift_vs_fy18_pp": 9.75
+          },
+          {
+            "fiscal_year": 2024,
+            "total_rev_musd": 391035.0,
+            "iphone_rev_musd": 201183.0,
+            "services_rev_musd": 96169.0,
+            "non_iphone_rev_musd": 189852.0,
+            "iphone_share_pct": 51.45,
+            "services_share_pct": 24.59,
+            "wearables_share_pct": 9.46,
+            "mac_share_pct": 7.67,
+            "ipad_share_pct": 6.83,
+            "non_iphone_share_pct": 48.55,
+            "services_to_iphone_ratio": 0.478,
+            "iphone_share_shift_vs_fy18_pp": -10.63,
+            "services_share_shift_vs_fy18_pp": 9.63,
+            "non_iphone_shift_vs_fy18_pp": 10.63
+          },
+          {
+            "fiscal_year": 2025,
+            "total_rev_musd": 416161.0,
+            "iphone_rev_musd": 209586.0,
+            "services_rev_musd": 109158.0,
+            "non_iphone_rev_musd": 206575.0,
+            "iphone_share_pct": 50.36,
+            "services_share_pct": 26.23,
+            "wearables_share_pct": 8.57,
+            "mac_share_pct": 8.1,
+            "ipad_share_pct": 6.73,
+            "non_iphone_share_pct": 49.64,
+            "services_to_iphone_ratio": 0.5208,
+            "iphone_share_shift_vs_fy18_pp": -11.72,
+            "services_share_shift_vs_fy18_pp": 11.26,
+            "non_iphone_shift_vs_fy18_pp": 11.72
+          }
+        ]
+      },
+      "q3_segment_fy18_vs_fy25_scorecard": {
+        "row_count": 5,
+        "columns": [
+          "segment",
+          "rev_fy2018_musd",
+          "rev_fy2025_musd",
+          "dollar_growth_musd",
+          "pct_of_total_company_growth",
+          "total_growth_pct",
+          "growth_multiple_7yr",
+          "share_fy2018_pct",
+          "share_fy2025_pct",
+          "share_shift_pp",
+          "avg_annual_yoy_pct",
+          "cumulative_8yr_rev_musd",
+          "pct_growth_rank",
+          "dollar_growth_rank"
+        ],
+        "rows": [
+          {
+            "segment": "Services",
+            "rev_fy2018_musd": 39748.0,
+            "rev_fy2025_musd": 109158.0,
+            "dollar_growth_musd": 69410.0,
+            "pct_of_total_company_growth": 46.1,
+            "total_growth_pct": 174.63,
+            "growth_multiple_7yr": 2.746,
+            "share_fy2018_pct": 14.97,
+            "share_fy2025_pct": 26.23,
+            "share_shift_pp": 11.26,
+            "avg_annual_yoy_pct": 15.64,
+            "cumulative_8yr_rev_musd": 576888.0,
+            "pct_growth_rank": 1,
+            "dollar_growth_rank": 1
+          },
+          {
+            "segment": "iPhone",
+            "rev_fy2018_musd": 164888.0,
+            "rev_fy2025_musd": 209586.0,
+            "dollar_growth_musd": 44698.0,
+            "pct_of_total_company_growth": 29.69,
+            "total_growth_pct": 27.11,
+            "growth_multiple_7yr": 1.271,
+            "share_fy2018_pct": 62.08,
+            "share_fy2025_pct": 50.36,
+            "share_shift_pp": -11.72,
+            "avg_annual_yoy_pct": 4.51,
+            "cumulative_8yr_rev_musd": 1453864.0,
+            "pct_growth_rank": 5,
+            "dollar_growth_rank": 2
+          },
+          {
+            "segment": "Wearables, Home & Accessories",
+            "rev_fy2018_musd": 17381.0,
+            "rev_fy2025_musd": 35686.0,
+            "dollar_growth_musd": 18305.0,
+            "pct_of_total_company_growth": 12.16,
+            "total_growth_pct": 105.32,
+            "growth_multiple_7yr": 2.053,
+            "share_fy2018_pct": 6.54,
+            "share_fy2025_pct": 8.57,
+            "share_shift_pp": 2.03,
+            "avg_annual_yoy_pct": 12.09,
+            "cumulative_8yr_rev_musd": 264627.0,
+            "pct_growth_rank": 2,
+            "dollar_growth_rank": 3
+          },
+          {
+            "segment": "iPad",
+            "rev_fy2018_musd": 18380.0,
+            "rev_fy2025_musd": 28023.0,
+            "dollar_growth_musd": 9643.0,
+            "pct_of_total_company_growth": 6.4,
+            "total_growth_pct": 52.46,
+            "growth_multiple_7yr": 1.525,
+            "share_fy2018_pct": 6.92,
+            "share_fy2025_pct": 6.73,
+            "share_shift_pp": -0.19,
+            "avg_annual_yoy_pct": 7.06,
+            "cumulative_8yr_rev_musd": 207555.0,
+            "pct_growth_rank": 3,
+            "dollar_growth_rank": 4
+          },
+          {
+            "segment": "Mac",
+            "rev_fy2018_musd": 25198.0,
+            "rev_fy2025_musd": 33708.0,
+            "dollar_growth_musd": 8510.0,
+            "pct_of_total_company_growth": 5.65,
+            "total_growth_pct": 33.77,
+            "growth_multiple_7yr": 1.338,
+            "share_fy2018_pct": 9.49,
+            "share_fy2025_pct": 8.1,
+            "share_shift_pp": -1.39,
+            "avg_annual_yoy_pct": 5.44,
+            "cumulative_8yr_rev_musd": 247976.0,
+            "pct_growth_rank": 4,
+            "dollar_growth_rank": 5
+          }
+        ]
+      }
+    },
+    "03_seasonality_and_risk.sql": {
+      "q1_fiscal_quarter_seasonality": {
+        "row_count": 4,
+        "columns": [
+          "fiscal_quarter",
+          "calendar_window",
+          "complete_quarters",
+          "mean_qtr_return_pct",
+          "positive_qtr_win_rate_pct",
+          "worst_qtr_return_pct",
+          "best_qtr_return_pct",
+          "avg_ann_volatility_pct",
+          "avg_max_drawdown_pct",
+          "avg_daily_volume",
+          "avg_rsi_14",
+          "return_rank"
+        ],
+        "rows": [
+          {
+            "fiscal_quarter": "Q1",
+            "calendar_window": "Oct-Dec (Holiday)",
+            "complete_quarters": 45,
+            "mean_qtr_return_pct": 11.45,
+            "positive_qtr_win_rate_pct": 71.11,
+            "worst_qtr_return_pct": -42.23,
+            "best_qtr_return_pct": 66.19,
+            "avg_ann_volatility_pct": 40.3,
+            "avg_max_drawdown_pct": -16.54,
+            "avg_daily_volume": 308995234,
+            "avg_rsi_14": 54.02,
+            "return_rank": 1
+          },
+          {
+            "fiscal_quarter": "Q2",
+            "calendar_window": "Jan-Mar",
+            "complete_quarters": 45,
+            "mean_qtr_return_pct": 8.8,
+            "positive_qtr_win_rate_pct": 53.33,
+            "worst_qtr_return_pct": -28.21,
+            "best_qtr_return_pct": 109.52,
+            "avg_ann_volatility_pct": 41.63,
+            "avg_max_drawdown_pct": -17.57,
+            "avg_daily_volume": 349175968,
+            "avg_rsi_14": 53.25,
+            "return_rank": 2
+          },
+          {
+            "fiscal_quarter": "Q3",
+            "calendar_window": "Apr-Jun",
+            "complete_quarters": 45,
+            "mean_qtr_return_pct": 3.85,
+            "positive_qtr_win_rate_pct": 60.0,
+            "worst_qtr_return_pct": -38.81,
+            "best_qtr_return_pct": 43.85,
+            "avg_ann_volatility_pct": 37.58,
+            "avg_max_drawdown_pct": -18.01,
+            "avg_daily_volume": 295406415,
+            "avg_rsi_14": 52.3,
+            "return_rank": 4
+          },
+          {
+            "fiscal_quarter": "Q4",
+            "calendar_window": "Jul-Sep",
+            "complete_quarters": 45,
+            "mean_qtr_return_pct": 5.47,
+            "positive_qtr_win_rate_pct": 64.44,
+            "worst_qtr_return_pct": -52.69,
+            "best_qtr_return_pct": 52.19,
+            "avg_ann_volatility_pct": 41.69,
+            "avg_max_drawdown_pct": -18.97,
+            "avg_daily_volume": 288126239,
+            "avg_rsi_14": 53.89,
+            "return_rank": 3
+          }
+        ]
+      },
+      "q2_decade_risk_return_profile": {
+        "row_count": 5,
+        "columns": [
+          "decade_label",
+          "complete_fys",
+          "first_fy",
+          "last_fy",
+          "avg_annual_return_pct",
+          "positive_fy_win_rate_pct",
+          "avg_ann_volatility_pct",
+          "avg_max_drawdown_pct",
+          "worst_intra_fy_drawdown_pct",
+          "avg_sharpe_proxy",
+          "best_fy_return_pct",
+          "worst_fy_return_pct",
+          "total_dividends_usd"
+        ],
+        "rows": [
+          {
+            "decade_label": "1980s",
+            "complete_fys": 8,
+            "first_fy": 1982,
+            "last_fy": 1989,
+            "avg_annual_return_pct": 43.72,
+            "positive_fy_win_rate_pct": 75.0,
+            "avg_ann_volatility_pct": 48.47,
+            "avg_max_drawdown_pct": -38.03,
+            "worst_intra_fy_drawdown_pct": -63.74,
+            "avg_sharpe_proxy": 1.026,
+            "best_fy_return_pct": 238.26,
+            "worst_fy_return_pct": -37.31,
+            "total_dividends_usd": 0.0075
+          },
+          {
+            "decade_label": "1990s",
+            "complete_fys": 10,
+            "first_fy": 1990,
+            "last_fy": 1999,
+            "avg_annual_return_pct": 14.01,
+            "positive_fy_win_rate_pct": 50.0,
+            "avg_ann_volatility_pct": 49.26,
+            "avg_max_drawdown_pct": -43.48,
+            "worst_intra_fy_drawdown_pct": -63.73,
+            "avg_sharpe_proxy": 0.204,
+            "best_fy_return_pct": 75.79,
+            "worst_fy_return_pct": -47.64,
+            "total_dividends_usd": 0.0264
+          },
+          {
+            "decade_label": "2000s",
+            "complete_fys": 10,
+            "first_fy": 2000,
+            "last_fy": 2009,
+            "avg_annual_return_pct": 42.18,
+            "positive_fy_win_rate_pct": 60.0,
+            "avg_ann_volatility_pct": 49.47,
+            "avg_max_drawdown_pct": -36.0,
+            "worst_intra_fy_drawdown_pct": -64.28,
+            "avg_sharpe_proxy": 1.152,
+            "best_fy_return_pct": 176.7,
+            "worst_fy_return_pct": -39.77,
+            "total_dividends_usd": 0.0
+          },
+          {
+            "decade_label": "2010s",
+            "complete_fys": 10,
+            "first_fy": 2010,
+            "last_fy": 2019,
+            "avg_annual_return_pct": 29.18,
+            "positive_fy_win_rate_pct": 90.0,
+            "avg_ann_volatility_pct": 25.55,
+            "avg_max_drawdown_pct": -20.54,
+            "worst_intra_fy_drawdown_pct": -41.23,
+            "avg_sharpe_proxy": 1.276,
+            "best_fy_return_pct": 75.7,
+            "worst_fy_return_pct": -26.83,
+            "total_dividends_usd": 4.0246
+          },
+          {
+            "decade_label": "2020s",
+            "complete_fys": 6,
+            "first_fy": 2020,
+            "last_fy": 2025,
+            "avg_annual_return_pct": 33.54,
+            "positive_fy_win_rate_pct": 83.33,
+            "avg_ann_volatility_pct": 31.1,
+            "avg_max_drawdown_pct": -24.66,
+            "worst_intra_fy_drawdown_pct": -33.36,
+            "avg_sharpe_proxy": 1.011,
+            "best_fy_return_pct": 108.88,
+            "worst_fy_return_pct": -1.78,
+            "total_dividends_usd": 5.485
+          }
+        ]
+      },
+      "q3_top10_best_and_worst_fiscal_years": {
+        "row_count": 20,
+        "columns": [
+          "category",
+          "rank_in_category",
+          "fiscal_year",
+          "annual_return_pct",
+          "annual_volatility_pct",
+          "max_drawdown_pct",
+          "sharpe_proxy",
+          "fy_close_end_usd"
+        ],
+        "rows": [
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 1,
+            "fiscal_year": 1987,
+            "annual_return_pct": 238.26,
+            "annual_volatility_pct": 43.04,
+            "max_drawdown_pct": -11.31,
+            "sharpe_proxy": 5.536,
+            "fy_close_end_usd": 0.3878
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 2,
+            "fiscal_year": 2005,
+            "annual_return_pct": 176.7,
+            "annual_volatility_pct": 41.34,
+            "max_drawdown_pct": -24.26,
+            "sharpe_proxy": 4.275,
+            "fy_close_end_usd": 1.6078
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 3,
+            "fiscal_year": 1986,
+            "annual_return_pct": 112.7,
+            "annual_volatility_pct": 40.77,
+            "max_drawdown_pct": -21.54,
+            "sharpe_proxy": 2.764,
+            "fy_close_end_usd": 0.1146
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 4,
+            "fiscal_year": 2020,
+            "annual_return_pct": 108.88,
+            "annual_volatility_pct": 44.28,
+            "max_drawdown_pct": -31.43,
+            "sharpe_proxy": 2.459,
+            "fy_close_end_usd": 112.5414
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 5,
+            "fiscal_year": 2007,
+            "annual_return_pct": 99.36,
+            "annual_volatility_pct": 34.03,
+            "max_drawdown_pct": -19.83,
+            "sharpe_proxy": 2.92,
+            "fy_close_end_usd": 4.6027
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 6,
+            "fiscal_year": 2004,
+            "annual_return_pct": 87.02,
+            "annual_volatility_pct": 37.49,
+            "max_drawdown_pct": -20.63,
+            "sharpe_proxy": 2.321,
+            "fy_close_end_usd": 0.5811
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 7,
+            "fiscal_year": 1998,
+            "annual_return_pct": 75.79,
+            "annual_volatility_pct": 59.75,
+            "max_drawdown_pct": -45.67,
+            "sharpe_proxy": 1.269,
+            "fy_close_end_usd": 0.2859
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 8,
+            "fiscal_year": 2012,
+            "annual_return_pct": 75.7,
+            "annual_volatility_pct": 27.45,
+            "max_drawdown_pct": -16.68,
+            "sharpe_proxy": 2.758,
+            "fy_close_end_usd": 20.0929
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 9,
+            "fiscal_year": 1991,
+            "annual_return_pct": 72.45,
+            "annual_volatility_pct": 50.34,
+            "max_drawdown_pct": -43.33,
+            "sharpe_proxy": 1.439,
+            "fy_close_end_usd": 0.3535
+          },
+          {
+            "category": "TOP_10_BEST",
+            "rank_in_category": 10,
+            "fiscal_year": 1999,
+            "annual_return_pct": 66.07,
+            "annual_volatility_pct": 59.93,
+            "max_drawdown_pct": -30.78,
+            "sharpe_proxy": 1.102,
+            "fy_close_end_usd": 0.4747
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 1,
+            "fiscal_year": 1993,
+            "annual_return_pct": -47.64,
+            "annual_volatility_pct": 43.89,
+            "max_drawdown_pct": -63.73,
+            "sharpe_proxy": -1.085,
+            "fy_close_end_usd": 0.1703
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 2,
+            "fiscal_year": 1996,
+            "annual_return_pct": -40.25,
+            "annual_volatility_pct": 49.68,
+            "max_drawdown_pct": -59.21,
+            "sharpe_proxy": -0.81,
+            "fy_close_end_usd": 0.1664
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 3,
+            "fiscal_year": 2001,
+            "annual_return_pct": -39.77,
+            "annual_volatility_pct": 67.27,
+            "max_drawdown_pct": -43.02,
+            "sharpe_proxy": -0.591,
+            "fy_close_end_usd": 0.2326
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 4,
+            "fiscal_year": 1985,
+            "annual_return_pct": -37.31,
+            "annual_volatility_pct": 45.65,
+            "max_drawdown_pct": -52.65,
+            "sharpe_proxy": -0.817,
+            "fy_close_end_usd": 0.0539
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 5,
+            "fiscal_year": 1990,
+            "annual_return_pct": -34.08,
+            "annual_volatility_pct": 38.96,
+            "max_drawdown_pct": -42.27,
+            "sharpe_proxy": -0.875,
+            "fy_close_end_usd": 0.205
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 6,
+            "fiscal_year": 2013,
+            "annual_return_pct": -26.83,
+            "annual_volatility_pct": 32.11,
+            "max_drawdown_pct": -41.23,
+            "sharpe_proxy": -0.836,
+            "fy_close_end_usd": 14.7018
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 7,
+            "fiscal_year": 2008,
+            "annual_return_pct": -25.94,
+            "annual_volatility_pct": 48.76,
+            "max_drawdown_pct": -47.33,
+            "sharpe_proxy": -0.532,
+            "fy_close_end_usd": 3.4088
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 8,
+            "fiscal_year": 1988,
+            "annual_return_pct": -22.84,
+            "annual_volatility_pct": 60.22,
+            "max_drawdown_pct": -52.74,
+            "sharpe_proxy": -0.379,
+            "fy_close_end_usd": 0.2992
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 9,
+            "fiscal_year": 2000,
+            "annual_return_pct": -18.66,
+            "annual_volatility_pct": 86.0,
+            "max_drawdown_pct": -64.28,
+            "sharpe_proxy": -0.217,
+            "fy_close_end_usd": 0.3861
+          },
+          {
+            "category": "TOP_10_WORST",
+            "rank_in_category": 10,
+            "fiscal_year": 1992,
+            "annual_return_pct": -8.02,
+            "annual_volatility_pct": 37.32,
+            "max_drawdown_pct": -37.81,
+            "sharpe_proxy": -0.215,
+            "fy_close_end_usd": 0.3252
+          }
+        ]
+      }
+    },
+    "04_fundamental_vs_market.sql": {
+      "q1_fundamental_vs_market_annual": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "revenue_total_musd",
+          "revenue_yoy_pct",
+          "services_yoy_pct",
+          "services_share_pct",
+          "non_iphone_share_pct",
+          "services_to_iphone_ratio",
+          "fy_end_close_usd",
+          "annual_stock_return_pct",
+          "valuation_gap_pp",
+          "annual_volatility_pct",
+          "sharpe_proxy",
+          "valuation_regime"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "revenue_total_musd": 265595.0,
+            "revenue_yoy_pct": null,
+            "services_yoy_pct": null,
+            "services_share_pct": 14.97,
+            "non_iphone_share_pct": 37.92,
+            "services_to_iphone_ratio": 0.2411,
+            "fy_end_close_usd": 53.47,
+            "annual_stock_return_pct": 48.69,
+            "valuation_gap_pp": null,
+            "annual_volatility_pct": 21.89,
+            "sharpe_proxy": 2.224,
+            "valuation_regime": "Baseline (No Prior-FY Rev)"
+          },
+          {
+            "fiscal_year": 2019,
+            "revenue_total_musd": 260174.0,
+            "revenue_yoy_pct": -2.04,
+            "services_yoy_pct": 16.46,
+            "services_share_pct": 17.79,
+            "non_iphone_share_pct": 45.27,
+            "services_to_iphone_ratio": 0.3251,
+            "fy_end_close_usd": 53.88,
+            "annual_stock_return_pct": 0.76,
+            "valuation_gap_pp": 2.8,
+            "annual_volatility_pct": 32.09,
+            "sharpe_proxy": 0.024,
+            "valuation_regime": "Aligned with Fundamentals"
+          },
+          {
+            "fiscal_year": 2020,
+            "revenue_total_musd": 274515.0,
+            "revenue_yoy_pct": 5.51,
+            "services_yoy_pct": 16.15,
+            "services_share_pct": 19.59,
+            "non_iphone_share_pct": 49.81,
+            "services_to_iphone_ratio": 0.3902,
+            "fy_end_close_usd": 112.54,
+            "annual_stock_return_pct": 108.88,
+            "valuation_gap_pp": 103.37,
+            "annual_volatility_pct": 44.28,
+            "sharpe_proxy": 2.459,
+            "valuation_regime": "Multiple Expansion"
+          },
+          {
+            "fiscal_year": 2021,
+            "revenue_total_musd": 365817.0,
+            "revenue_yoy_pct": 33.26,
+            "services_yoy_pct": 27.26,
+            "services_share_pct": 18.7,
+            "non_iphone_share_pct": 47.52,
+            "services_to_iphone_ratio": 0.3564,
+            "fy_end_close_usd": 138.39,
+            "annual_stock_return_pct": 22.97,
+            "valuation_gap_pp": -10.29,
+            "annual_volatility_pct": 27.96,
+            "sharpe_proxy": 0.822,
+            "valuation_regime": "Multiple Compression"
+          },
+          {
+            "fiscal_year": 2022,
+            "revenue_total_musd": 394328.0,
+            "revenue_yoy_pct": 7.79,
+            "services_yoy_pct": 14.18,
+            "services_share_pct": 19.81,
+            "non_iphone_share_pct": 47.89,
+            "services_to_iphone_ratio": 0.3802,
+            "fy_end_close_usd": 135.92,
+            "annual_stock_return_pct": -1.78,
+            "valuation_gap_pp": -9.58,
+            "annual_volatility_pct": 31.93,
+            "sharpe_proxy": -0.056,
+            "valuation_regime": "Multiple Compression"
+          },
+          {
+            "fiscal_year": 2023,
+            "revenue_total_musd": 383285.0,
+            "revenue_yoy_pct": -2.8,
+            "services_yoy_pct": 9.05,
+            "services_share_pct": 22.23,
+            "non_iphone_share_pct": 47.67,
+            "services_to_iphone_ratio": 0.4248,
+            "fy_end_close_usd": 169.39,
+            "annual_stock_return_pct": 24.62,
+            "valuation_gap_pp": 27.42,
+            "annual_volatility_pct": 27.58,
+            "sharpe_proxy": 0.893,
+            "valuation_regime": "Multiple Expansion"
+          },
+          {
+            "fiscal_year": 2024,
+            "revenue_total_musd": 391035.0,
+            "revenue_yoy_pct": 2.02,
+            "services_yoy_pct": 12.87,
+            "services_share_pct": 24.59,
+            "non_iphone_share_pct": 48.55,
+            "services_to_iphone_ratio": 0.478,
+            "fy_end_close_usd": 231.7,
+            "annual_stock_return_pct": 36.79,
+            "valuation_gap_pp": 34.76,
+            "annual_volatility_pct": 22.31,
+            "sharpe_proxy": 1.649,
+            "valuation_regime": "Multiple Expansion"
+          },
+          {
+            "fiscal_year": 2025,
+            "revenue_total_musd": 416161.0,
+            "revenue_yoy_pct": 6.43,
+            "services_yoy_pct": 13.51,
+            "services_share_pct": 26.23,
+            "non_iphone_share_pct": 49.64,
+            "services_to_iphone_ratio": 0.5208,
+            "fy_end_close_usd": 254.38,
+            "annual_stock_return_pct": 9.79,
+            "valuation_gap_pp": 3.37,
+            "annual_volatility_pct": 32.56,
+            "sharpe_proxy": 0.301,
+            "valuation_regime": "Aligned with Fundamentals"
+          }
+        ]
+      },
+      "q2_services_era_vs_stock_performance": {
+        "row_count": 2,
+        "columns": [
+          "business_era",
+          "fiscal_years",
+          "avg_total_rev_musd",
+          "avg_services_rev_musd",
+          "avg_iphone_share_pct",
+          "avg_services_share_pct",
+          "avg_non_iphone_share_pct",
+          "avg_services_to_iphone_ratio",
+          "avg_rev_yoy_pct",
+          "avg_stock_return_pct",
+          "avg_valuation_gap_pp",
+          "avg_ann_volatility_pct",
+          "avg_max_drawdown_pct",
+          "avg_sharpe_proxy"
+        ],
+        "rows": [
+          {
+            "business_era": "1_Early_Services_Ramp (FY2018-FY2021)",
+            "fiscal_years": 4,
+            "avg_total_rev_musd": 291525.25,
+            "avg_services_rev_musd": 52058.0,
+            "avg_iphone_share_pct": 54.87,
+            "avg_services_share_pct": 17.76,
+            "avg_non_iphone_share_pct": 45.13,
+            "avg_services_to_iphone_ratio": 0.3282,
+            "avg_rev_yoy_pct": 12.24,
+            "avg_stock_return_pct": 45.32,
+            "avg_valuation_gap_pp": 31.96,
+            "avg_ann_volatility_pct": 31.55,
+            "avg_max_drawdown_pct": -25.5,
+            "avg_sharpe_proxy": 1.382
+          },
+          {
+            "business_era": "2_Services_Scale_Era (FY2022-FY2025)",
+            "fiscal_years": 4,
+            "avg_total_rev_musd": 396202.25,
+            "avg_services_rev_musd": 92164.0,
+            "avg_iphone_share_pct": 51.56,
+            "avg_services_share_pct": 23.22,
+            "avg_non_iphone_share_pct": 48.44,
+            "avg_services_to_iphone_ratio": 0.451,
+            "avg_rev_yoy_pct": 3.36,
+            "avg_stock_return_pct": 17.35,
+            "avg_valuation_gap_pp": 13.99,
+            "avg_ann_volatility_pct": 28.59,
+            "avg_max_drawdown_pct": -24.48,
+            "avg_sharpe_proxy": 0.697
+          }
+        ]
+      },
+      "q3_sma200_technical_trend_regimes": {
+        "row_count": 2,
+        "columns": [
+          "above_sma_200",
+          "trend_regime",
+          "trading_days",
+          "pct_of_valid_days",
+          "avg_daily_return_bps",
+          "annualized_return_proxy_pct",
+          "positive_day_win_rate_pct",
+          "avg_vol_20d_ann_pct",
+          "avg_vol_60d_ann_pct",
+          "avg_drawdown_from_ath_pct",
+          "avg_rsi_14",
+          "avg_volume_ratio",
+          "avg_fwd_20d_return_pct",
+          "avg_fwd_60d_return_pct"
+        ],
+        "rows": [
+          {
+            "above_sma_200": 1,
+            "trend_regime": "Above SMA-200 (Bull Trend)",
+            "trading_days": 7331,
+            "pct_of_valid_days": 65.63,
+            "avg_daily_return_bps": 26.32,
+            "annualized_return_proxy_pct": 66.32,
+            "positive_day_win_rate_pct": 52.87,
+            "avg_vol_20d_ann_pct": 34.85,
+            "avg_vol_60d_ann_pct": 36.08,
+            "avg_drawdown_from_ath_pct": -20.42,
+            "avg_rsi_14": 57.97,
+            "avg_volume_ratio": 1.015,
+            "avg_fwd_20d_return_pct": 2.17,
+            "avg_fwd_60d_return_pct": 6.63
+          },
+          {
+            "above_sma_200": 0,
+            "trend_regime": "Below SMA-200 (Bear / Correction)",
+            "trading_days": 3840,
+            "pct_of_valid_days": 34.37,
+            "avg_daily_return_bps": -16.84,
+            "annualized_return_proxy_pct": -42.44,
+            "positive_day_win_rate_pct": 44.9,
+            "avg_vol_20d_ann_pct": 46.49,
+            "avg_vol_60d_ann_pct": 47.84,
+            "avg_drawdown_from_ath_pct": -47.93,
+            "avg_rsi_14": 44.9,
+            "avg_volume_ratio": 1.011,
+            "avg_fwd_20d_return_pct": 2.53,
+            "avg_fwd_60d_return_pct": 8.36
+          }
+        ]
+      },
+      "q4_annual_fundamental_join_with_daily_regime": {
+        "row_count": 8,
+        "columns": [
+          "fiscal_year",
+          "revenue_total_musd",
+          "revenue_yoy_pct",
+          "services_share_pct",
+          "annual_stock_return_pct",
+          "valuation_gap_pp",
+          "pct_days_above_sma_200",
+          "avg_daily_rsi_14",
+          "worst_ath_drawdown_pct"
+        ],
+        "rows": [
+          {
+            "fiscal_year": 2018,
+            "revenue_total_musd": 265595.0,
+            "revenue_yoy_pct": null,
+            "services_share_pct": 14.97,
+            "annual_stock_return_pct": 48.69,
+            "valuation_gap_pp": null,
+            "pct_days_above_sma_200": 96.81,
+            "avg_daily_rsi_14": 57.78,
+            "worst_ath_drawdown_pct": -13.45
+          },
+          {
+            "fiscal_year": 2019,
+            "revenue_total_musd": 260174.0,
+            "revenue_yoy_pct": -2.04,
+            "services_share_pct": 17.79,
+            "annual_stock_return_pct": 0.76,
+            "valuation_gap_pp": 2.8,
+            "pct_days_above_sma_200": 58.17,
+            "avg_daily_rsi_14": 54.94,
+            "worst_ath_drawdown_pct": -38.52
+          },
+          {
+            "fiscal_year": 2020,
+            "revenue_total_musd": 274515.0,
+            "revenue_yoy_pct": 5.51,
+            "services_share_pct": 19.59,
+            "annual_stock_return_pct": 108.88,
+            "valuation_gap_pp": 103.37,
+            "pct_days_above_sma_200": 95.65,
+            "avg_daily_rsi_14": 63.82,
+            "worst_ath_drawdown_pct": -31.43
+          },
+          {
+            "fiscal_year": 2021,
+            "revenue_total_musd": 365817.0,
+            "revenue_yoy_pct": 33.26,
+            "services_share_pct": 18.7,
+            "annual_stock_return_pct": 22.97,
+            "valuation_gap_pp": -10.29,
+            "pct_days_above_sma_200": 99.6,
+            "avg_daily_rsi_14": 54.46,
+            "worst_ath_drawdown_pct": -18.94
+          },
+          {
+            "fiscal_year": 2022,
+            "revenue_total_musd": 394328.0,
+            "revenue_yoy_pct": 7.79,
+            "services_share_pct": 19.81,
+            "annual_stock_return_pct": -1.78,
+            "valuation_gap_pp": -9.58,
+            "pct_days_above_sma_200": 66.27,
+            "avg_daily_rsi_14": 52.11,
+            "worst_ath_drawdown_pct": -28.35
+          },
+          {
+            "fiscal_year": 2023,
+            "revenue_total_musd": 383285.0,
+            "revenue_yoy_pct": -2.8,
+            "services_share_pct": 22.23,
+            "annual_stock_return_pct": 24.62,
+            "valuation_gap_pp": 27.42,
+            "pct_days_above_sma_200": 65.2,
+            "avg_daily_rsi_14": 54.35,
+            "worst_ath_drawdown_pct": -30.91
+          },
+          {
+            "fiscal_year": 2024,
+            "revenue_total_musd": 391035.0,
+            "revenue_yoy_pct": 2.02,
+            "services_share_pct": 24.59,
+            "annual_stock_return_pct": 36.79,
+            "valuation_gap_pp": 34.76,
+            "pct_days_above_sma_200": 78.09,
+            "avg_daily_rsi_14": 53.86,
+            "worst_ath_drawdown_pct": -16.61
+          },
+          {
+            "fiscal_year": 2025,
+            "revenue_total_musd": 416161.0,
+            "revenue_yoy_pct": 6.43,
+            "services_share_pct": 26.23,
+            "annual_stock_return_pct": 9.79,
+            "valuation_gap_pp": 3.37,
+            "pct_days_above_sma_200": 58.4,
+            "avg_daily_rsi_14": 53.94,
+            "worst_ath_drawdown_pct": -33.36
+          }
+        ]
+      }
+    }
+  }
+}
