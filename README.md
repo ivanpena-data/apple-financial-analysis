@@ -8,6 +8,7 @@ Built as a fully reproducible multi-tool portfolio project across **Python**, **
 ![SQL](https://img.shields.io/badge/SQL-ANSI%20%2F%20SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-Dynamic%20Dashboard-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Complete-2EA44F?style=flat-square)
+![Workflow](https://img.shields.io/badge/Workflow-Human--Directed%20%2B%20AI--Assisted-6E56CF?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-0071E3?style=flat-square)
 
 ---
@@ -202,6 +203,16 @@ python src/build_excel_dashboard.py
 # 6. Open the executed Exploratory Data Analysis notebook
 jupyter notebook notebooks/EDA_Apple.ipynb
 ```
+
+---
+
+## Workflow Transparency — Human-Directed, AI-Assisted Development
+
+In the spirit of full transparency and modern **Human-in-the-Loop (HITL)** analytics practices, this repository was built through a **human-directed, AI-assisted workflow**:
+
+- **Human Direction & Domain Framing (Iván Peña):** Problem definition, Kaggle dataset selection, core business questions (segment mix shift, fiscal seasonality, and revenue-to-price relationships), initial exploratory notebook prototype, repository organization, and final portfolio review.
+- **AI-Assisted Engineering & Automation:** AI coding and multi-agent workflows were orchestrated under human supervision to implement and accelerate the automated Python ETL pipeline (`src/data_cleaning.py`), formal statistical hypothesis tests (`scipy.stats`), ANSI SQL verification suite (`src/run_sql_analysis.py`), programmatic `openpyxl` Excel dashboard generator (`src/build_excel_dashboard.py`), and publication-grade chart styling.
+- **Verification Standard:** Rather than trusting AI outputs blindly, every script is deterministic and backed by automated checks (`$0.00` 10-K segment reconciliation, `15/15` SQL query execution tests, and cross-artifact numerical parity). As I continue advancing my hands-on Python and SQL training, I use this project both as a transparent showcase of **AI-augmented analytics orchestration** and as a structured study reference.
 
 ---
 
