@@ -185,7 +185,7 @@ The raw dataset (`data/raw/aapl_master_enriched.csv`) is versioned directly in t
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Ivan-Developer-ict/apple-financial-analysis.git
+git clone https://github.com/ivanpena-data/apple-financial-analysis.git
 cd apple-financial-analysis
 
 # 2. Install Python dependencies (Python 3.10+ recommended; verified on Python 3.13)
@@ -220,7 +220,7 @@ In the spirit of full transparency and modern **Human-in-the-Loop (HITL)** analy
 
 **Iván Esteban Peña Roldán**
 
-- **GitHub:** [github.com/Ivan-Developer-ict](https://github.com/Ivan-Developer-ict)
+- **GitHub:** [github.com/ivanpena-data](https://github.com/ivanpena-data)
 - **LinkedIn:** [linkedin.com/in/iván-peña](https://www.linkedin.com/in/iv%C3%A1n-pe%C3%B1a)
 - **Email:** [investmentsandbusinessivan@gmail.com](mailto:investmentsandbusinessivan@gmail.com)
 
