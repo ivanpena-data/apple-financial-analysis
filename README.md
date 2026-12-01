@@ -1,4 +1,4 @@
-# Apple Inc. (AAPL) — 45-Year Financial & Market Analysis (1980–2026)
+# Apple Inc. (AAPL) — 45-Year Financial & Market Analysis (1980–2026) IA developed
 
 **End-to-end financial analytics, data-integrity engineering, and valuation study covering 45.1 years of Apple Inc. market history (11,370 trading days) and 8 years of audited 10-K product segment revenue (FY2018–FY2025).**  
 Built as a fully reproducible multi-tool portfolio project across **Python**, **ANSI SQL**, **Jupyter**, and **Excel** — with zero reconciliation variance (`$0.00`) and full numerical parity across every deliverable.
