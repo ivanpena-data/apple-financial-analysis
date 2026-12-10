@@ -3,6 +3,17 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Test & linter caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
 # Virtual environments
 .venv/
 venv/
@@ -12,6 +23,16 @@ env/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Local database & spreadsheet scratch files
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
 
 # IDE / Editor configs
 .vscode/
@@ -23,11 +44,6 @@ env/
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Microsoft Office temporary lock files
-~$*.xlsx
-~$*.xls
-~$*.docx
 
 # Logs & temporary files
 *.log
